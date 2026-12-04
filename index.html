@@ -22,7 +22,7 @@
 
   <section>
     <h2>Summary</h2>
-    <p>SOC analyst with 2 years at the New York State Education Department protecting 3,000+ users with Microsoft Defender XDR, CrowdStrike Falcon, and custom KQL detections. Investigates phishing, BEC, and account compromise, and built a Charlotte AI triage agent now used by the team. CompTIA Security+ and CNSP certified; M.S. candidate in AI for Business.</p>
+    <p>SOC analyst with 2 years at the New York State Education Department (3,000+ users). Traced a 175-message impersonation campaign and shipped a detection with zero false positives, contains phishing account compromises, and built a Charlotte AI agent to speed endpoint triage. CompTIA Security+ and CNSP certified; M.S. candidate in AI for Business.</p>
   </section>
 
   <section>
@@ -31,9 +31,9 @@
       <div class="skill-row"><span class="skill-label">Certifications</span><span class="skill-value">CompTIA Security+ (Active), Certified Network Security Practitioner (CNSP)</span></div>
       <div class="skill-row"><span class="skill-label">Security Operations</span><span class="skill-value">SOC Alert Triage &amp; Escalation, Incident Response (NIST SP 800-61), Phishing &amp; BEC Analysis, Detection Engineering, Threat Hunting, IOC Enrichment, MITRE ATT&amp;CK Mapping</span></div>
       <div class="skill-row"><span class="skill-label">Security Platforms</span><span class="skill-value">Microsoft Defender XDR &amp; Defender for Office 365, Advanced Hunting, CrowdStrike Falcon (EDR) &amp; Charlotte AI, Microsoft Purview (DLP, Sensitivity Labels), Splunk (log search)</span></div>
-      <div class="skill-row"><span class="skill-label">Identity &amp; Email</span><span class="skill-value">Entra ID, Active Directory, Group Policy, Access Reviews, MFA, Exchange Online</span></div>
+      <div class="skill-row"><span class="skill-label">Identity &amp; Email</span><span class="skill-value">Entra ID, Active Directory, Group Policy, Privileged Access Reviews, MFA, Exchange Online</span></div>
       <div class="skill-row"><span class="skill-label">Vulnerability &amp; Network</span><span class="skill-value">Qualys, Check Point Firewall Logs, MS-ISAC Threat Intelligence</span></div>
-      <div class="skill-row"><span class="skill-label">Languages &amp; Standards</span><span class="skill-value">KQL, Python, PowerShell, SQL; MITRE ATT&amp;CK, NIST CSF, FERPA</span></div>
+      <div class="skill-row"><span class="skill-label">Languages &amp; Standards</span><span class="skill-value">KQL, Python, PowerShell; MITRE ATT&amp;CK, NIST CSF, FERPA</span></div>
       <div class="skill-row"><span class="skill-label">Tools &amp; Documentation</span><span class="skill-value">Jira, FootPrints, SOC Runbooks</span></div>
     </div>
   </section>
@@ -48,13 +48,17 @@
       </div>
       <ul>
         <li>Investigated a display-name impersonation campaign across 175 messages and 109 recipients, tracing rotating sender domains to shared email service providers, and built a KQL detection that validated with zero false positives and now enforces.</li>
-        <li>Build custom KQL detection rules in Defender XDR mapped to MITRE ATT&amp;CK, including malicious inbox rules and sign-ins from outside the U.S., validating each against historical data before enforcing.</li>
-        <li>Built a CrowdStrike Charlotte AI agent, now used by SecOps, that extracts the file or URL behind a detection, summarizes what happened, checks for prior occurrences, and recommends next steps.</li>
-        <li>Triage alerts from Defender XDR, CrowdStrike Falcon, Entra ID, Purview, and Splunk, separating false positives from real threats and escalating with documented scope, impact, and containment steps.</li>
-        <li>Investigate phishing, BEC, and account compromise through header and URL analysis, message trace, Entra sign-in and inbox-rule review, and Splunk AD logs; contain via session revocation, credential reset, and MFA re-registration.</li>
-        <li>Audited 141 anti-spam allowed-sender entries, flagging stale device exemptions that bypassed spoof filtering and proposing an IP-scoped mail flow rule; route Qualys web app findings for 30+ sites to owners and track each fix or risk acceptance.</li>
-        <li>With my supervisor, configured 7 Microsoft Purview sensitivity labels and DLP through project intake, and rolled out a stronger AD password policy by OU via Group Policy with change tickets and user notice.</li>
-        <li>Tune CrowdStrike Falcon exclusions for known-benign activity such as vendor update tools, and wrote SOC runbooks for phishing, account compromise, and quarantine, DLP, and label requests.</li>
+        <li>Contained a phishing account compromise: traced Entra ID sign-ins, devices, and the link's redirect chain, revoked sessions, reset the password and MFA, identified other users who clicked, and blocked the URL and IP.</li>
+        <li>Build custom KQL detection rules in Defender XDR mapped to MITRE ATT&amp;CK, such as malicious inbox rules and sign-ins from outside the U.S., validating each against historical data before enforcing.</li>
+        <li>Built a CrowdStrike Charlotte AI agent that pulls the file or URL behind a detection, summarizes it, checks prior occurrences, and recommends next steps.</li>
+        <li>Triage alerts from Defender XDR, CrowdStrike Falcon, Entra ID, Purview, and Splunk, separating false positives from real threats and escalating with documented scope and impact.</li>
+        <li>Tune CrowdStrike Falcon with team-approved exclusions scoped to hash, path, or signer after confirming each is benign.</li>
+        <li>Review privileged access: Domain Admin and Enterprise Admin membership in AD and role assignments in Entra ID.</li>
+        <li>Audited 141 anti-spam allowed-sender entries, flagging stale exemptions that bypassed spoof filtering, and proposed an IP-scoped mail flow rule.</li>
+        <li>Route Qualys web application findings for 30+ agency websites to owners and track each fix or risk-acceptance decision.</li>
+        <li>Partnered with supervisor to configure 7 Purview sensitivity labels and DLP policies through project intake.</li>
+        <li>Partnered with supervisor on a phased AD password policy rollout by OU via Group Policy, with change tickets and user notice.</li>
+        <li>Wrote SOC runbooks for phishing and BEC response, account compromise, and quarantine, DLP, and sensitivity-label requests.</li>
       </ul>
     </div>
 
@@ -65,7 +69,6 @@
       </div>
       <ul>
         <li>Researched MS-ISAC threat alerts against firewall logs, confirming whether connections were dropped and checking IP reputation, and escalated serious findings to full-time analysts.</li>
-        <li>Routed Qualys vulnerability findings to system owners, confirming awareness and their remediation or risk-acceptance plans.</li>
         <li>Conducted FERPA data security reviews with Local Educational Agencies statewide, delivering NIST CSF remediation guidance.</li>
         <li>Built security awareness training for new hires and users who clicked phishing emails, covering phishing identification, suspicious links, password hygiene, and incident reporting.</li>
       </ul>
@@ -91,7 +94,7 @@
         <span class="entry-date">2026</span>
       </div>
       <ul>
-        <li>Authored a five-phase <a href="https://github.com/sajayi1/security-queries/blob/main/KQL/AccountCompromise/PLAYBOOK.md" target="_blank" rel="noopener">email account compromise hunting playbook</a> pairing Defender XDR KQL with Exchange Online PowerShell, with a scenario router mapping each alert type to the phases it needs.</li>
+        <li>Authored a five-phase <a href="https://github.com/sajayi1/security-queries/blob/main/KQL/AccountCompromise/PLAYBOOK.md" target="_blank" rel="noopener">email account compromise hunting playbook</a>, used in work investigations, pairing Defender XDR KQL with Exchange Online PowerShell, with a scenario router mapping each alert type to the phases it needs.</li>
         <li>Built a standard-library <a href="https://github.com/sajayi1/security-queries/tree/main/Python/PhishingTriage" target="_blank" rel="noopener">Python triage tool</a> that parses .eml, Outlook .msg, and Defender ZIP exports, unwraps Safe Links, extracts IOCs, and generates the Advanced Hunting query to scope a campaign.</li>
       </ul>
     </div>
