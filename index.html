@@ -13,25 +13,28 @@
   <header class="header">
     <h1>Samuel Ajayi</h1>
     <p class="contact">
-      Albany, NY (open to relocation) &nbsp;|&nbsp; 347-901-6771 &nbsp;|&nbsp;
+      Albany, NY &nbsp;|&nbsp; 347-901-6771 &nbsp;|&nbsp;
       <a href="mailto:sajayi343@gmail.com">sajayi343@gmail.com</a> &nbsp;|&nbsp;
       <a href="https://github.com/sajayi1" target="_blank" rel="noopener">GitHub</a> &nbsp;|&nbsp;
-      <a href="https://www.linkedin.com/in/samuel-ajayi-6b779524a/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.linkedin.com/in/samuelajayi-soc/" target="_blank" rel="noopener">LinkedIn</a>
     </p>
   </header>
+
+  <section>
+    <h2>Summary</h2>
+    <p>SOC analyst with 2 years at the New York State Education Department protecting 3,000+ users with Microsoft Defender XDR, CrowdStrike Falcon, and custom KQL detections. Investigates phishing, BEC, and account compromise, and built a Charlotte AI triage agent now used by the team. CompTIA Security+ and CNSP certified; M.S. candidate in AI for Business.</p>
+  </section>
 
   <section>
     <h2>Certifications &amp; Technical Skills</h2>
     <div class="skills">
       <div class="skill-row"><span class="skill-label">Certifications</span><span class="skill-value">CompTIA Security+ (Active), Certified Network Security Practitioner (CNSP)</span></div>
-      <div class="skill-row"><span class="skill-label">Training</span><span class="skill-value">Microsoft SC-200 Security Operations Analyst course</span></div>
-      <div class="skill-row"><span class="skill-label">Security Operations</span><span class="skill-value">SOC Alert Triage &amp; Escalation, Incident Response (NIST SP 800-61), Threat Hunting, Detection Engineering, Phishing &amp; BEC Analysis, IOC Enrichment, MITRE ATT&amp;CK Mapping, Log Analysis, Root Cause Analysis</span></div>
-      <div class="skill-row"><span class="skill-label">SIEM, XDR &amp; EDR</span><span class="skill-value">Splunk (SIEM), Microsoft Defender XDR, Defender for Office 365, Advanced Hunting, CrowdStrike Falcon (EDR), Check Point Firewall Logs, MS-ISAC Threat Intel</span></div>
-      <div class="skill-row"><span class="skill-label">Identity &amp; Data Protection</span><span class="skill-value">Entra ID (Azure AD), Active Directory, Group Policy, IAM, MFA, Microsoft Purview, Purview DLP, Sensitivity Labels, Exchange Online, Zero Trust Architecture</span></div>
-      <div class="skill-row"><span class="skill-label">Vulnerability &amp; Endpoint</span><span class="skill-value">Qualys, Nessus, MECM, Windows, macOS, and Linux endpoint posture</span></div>
-      <div class="skill-row"><span class="skill-label">Languages &amp; Querying</span><span class="skill-value">KQL, Python, PowerShell, SQL, JavaScript, HTML, CSS</span></div>
-      <div class="skill-row"><span class="skill-label">Frameworks &amp; Compliance</span><span class="skill-value">MITRE ATT&amp;CK, NIST CSF, NIST SP 800-61, FERPA, HIPAA</span></div>
-      <div class="skill-row"><span class="skill-label">Workflow &amp; Documentation</span><span class="skill-value">Jira, Confluence, SharePoint, FootPrints, Project Intake &amp; Change Approval, Playbook &amp; Runbook Development</span></div>
+      <div class="skill-row"><span class="skill-label">Security Operations</span><span class="skill-value">SOC Alert Triage &amp; Escalation, Incident Response (NIST SP 800-61), Phishing &amp; BEC Analysis, Detection Engineering, Threat Hunting, IOC Enrichment, MITRE ATT&amp;CK Mapping</span></div>
+      <div class="skill-row"><span class="skill-label">Security Platforms</span><span class="skill-value">Microsoft Defender XDR &amp; Defender for Office 365, Advanced Hunting, CrowdStrike Falcon (EDR) &amp; Charlotte AI, Microsoft Purview (DLP, Sensitivity Labels), Splunk (log search)</span></div>
+      <div class="skill-row"><span class="skill-label">Identity &amp; Email</span><span class="skill-value">Entra ID, Active Directory, Group Policy, Access Reviews, MFA, Exchange Online</span></div>
+      <div class="skill-row"><span class="skill-label">Vulnerability &amp; Network</span><span class="skill-value">Qualys, Check Point Firewall Logs, MS-ISAC Threat Intelligence</span></div>
+      <div class="skill-row"><span class="skill-label">Languages &amp; Standards</span><span class="skill-value">KQL, Python, PowerShell, SQL; MITRE ATT&amp;CK, NIST CSF, FERPA</span></div>
+      <div class="skill-row"><span class="skill-label">Tools &amp; Documentation</span><span class="skill-value">Jira, FootPrints, SOC Runbooks</span></div>
     </div>
   </section>
 
@@ -44,18 +47,14 @@
         <span class="entry-date">Jan 2025-Present</span>
       </div>
       <ul>
-        <li>Triage 300+ security alerts per month across Defender XDR, CrowdStrike Falcon (EDR), and Entra ID Protection, including ~20 phishing and BEC investigations, escalating confirmed incidents with documented scope, impact, and containment actions.</li>
-        <li>Build and deploy custom KQL detection rules in Defender XDR mapped to MITRE ATT&amp;CK (T1566 Phishing, T1078 Valid Accounts, T1564.008 Email Hiding Rules), validating precision against historical mail before promoting each rule to enforcing.</li>
-        <li>Investigated a display-name impersonation campaign across 175 messages and 109 recipients, correlating rotating sender domains over shared email service providers, and shipped a detection rule that ran with zero false positives on validation.</li>
-        <li>Own end-to-end phishing and BEC response, covering header, URL, and attachment analysis, message trace, IOC extraction and enrichment, and recipient impact assessment.</li>
-        <li>Investigate account compromise via Entra ID sign-in and audit logs, risky sign-in detections, MFA registration changes, and Exchange Online inbox rule review, pivoting into Splunk for Active Directory authentication logs and Check Point firewall logs to confirm scope; contain through session revocation, credential reset, and MFA re-registration.</li>
-        <li>Tune CrowdStrike Falcon prevention policies across Windows, macOS, and Linux, reducing false-positive detections by 50% while expanding detection coverage.</li>
-        <li>Audited 141 anti-spam allowed-sender entries, identifying stale device exemptions that bypassed spam and spoof filtering, and proposed an IP-scoped mail flow rule to authenticate devices on origin rather than a spoofable From address.</li>
-        <li>Implemented and manage 7 Microsoft Purview sensitivity labels across Microsoft 365, adapting each to department needs and taking every label change through project intake for review and approval.</li>
-        <li>Deployed and tuned Purview DLP policies, validating external-recipient, policy-tip, user justification, and encryption behavior, and cutting false-positive alerts on PII and SSN handling.</li>
-        <li>Coordinate Qualys web application scan remediation across 30+ agency websites, confirming the responsible point of contact for each application, routing findings to the right owner, and following up with owners on remediation.</li>
-        <li>Hardened enterprise Active Directory password policy through Group Policy across 3,000+ accounts, reducing exposure to credential stuffing and password spray (T1110).</li>
-        <li>Authored SOC runbooks and user-facing guidance for phishing triage, quarantine release, DLP, sensitivity labels, and account-compromise response, standardizing investigation steps and analyst handoff.</li>
+        <li>Investigated a display-name impersonation campaign across 175 messages and 109 recipients, tracing rotating sender domains to shared email service providers, and built a KQL detection that validated with zero false positives and now enforces.</li>
+        <li>Build custom KQL detection rules in Defender XDR mapped to MITRE ATT&amp;CK, including malicious inbox rules and sign-ins from outside the U.S., validating each against historical data before enforcing.</li>
+        <li>Built a CrowdStrike Charlotte AI agent, now used by SecOps, that extracts the file or URL behind a detection, summarizes what happened, checks for prior occurrences, and recommends next steps.</li>
+        <li>Triage alerts from Defender XDR, CrowdStrike Falcon, Entra ID, Purview, and Splunk, separating false positives from real threats and escalating with documented scope, impact, and containment steps.</li>
+        <li>Investigate phishing, BEC, and account compromise through header and URL analysis, message trace, Entra sign-in and inbox-rule review, and Splunk AD logs; contain via session revocation, credential reset, and MFA re-registration.</li>
+        <li>Audited 141 anti-spam allowed-sender entries, flagging stale device exemptions that bypassed spoof filtering and proposing an IP-scoped mail flow rule; route Qualys web app findings for 30+ sites to owners and track each fix or risk acceptance.</li>
+        <li>With my supervisor, configured 7 Microsoft Purview sensitivity labels and DLP through project intake, and rolled out a stronger AD password policy by OU via Group Policy with change tickets and user notice.</li>
+        <li>Tune CrowdStrike Falcon exclusions for known-benign activity such as vendor update tools, and wrote SOC runbooks for phishing, account compromise, and quarantine, DLP, and label requests.</li>
       </ul>
     </div>
 
@@ -65,10 +64,10 @@
         <span class="entry-date">Jan 2024-Dec 2024</span>
       </div>
       <ul>
-        <li>Correlated MS-ISAC threat intelligence against firewall and IDS logs to identify malicious traffic, tuning rules to detect, accept, or drop network connections.</li>
-        <li>Administered the enterprise vulnerability management lifecycle using Nessus and Qualys, improving operational efficiency by 20% through false-positive reduction.</li>
-        <li>Conducted FERPA data security reviews with Local Educational Agencies statewide, delivering remediation guidance based on NIST CSF.</li>
-        <li>Built the department-wide cybersecurity awareness training delivered to 3,000+ staff, covering phishing identification, suspicious links, password hygiene, and incident reporting procedures.</li>
+        <li>Researched MS-ISAC threat alerts against firewall logs, confirming whether connections were dropped and checking IP reputation, and escalated serious findings to full-time analysts.</li>
+        <li>Routed Qualys vulnerability findings to system owners, confirming awareness and their remediation or risk-acceptance plans.</li>
+        <li>Conducted FERPA data security reviews with Local Educational Agencies statewide, delivering NIST CSF remediation guidance.</li>
+        <li>Built security awareness training for new hires and users who clicked phishing emails, covering phishing identification, suspicious links, password hygiene, and incident reporting.</li>
       </ul>
     </div>
 
@@ -78,8 +77,7 @@
         <span class="entry-date">Aug 2023-Dec 2024</span>
       </div>
       <ul>
-        <li>Resolved account lockouts and access requests for alumni and staff by phone, walking users through password reset and MFA re-enrollment using internal documentation; tracked tickets in FootPrints.</li>
-        <li>Provided on-site classroom support for faculty, troubleshooting presentation, printer, and endpoint issues.</li>
+        <li>Resolved account lockouts and access requests by phone and supported faculty in classrooms; tracked tickets in FootPrints.</li>
       </ul>
     </div>
   </section>
@@ -94,41 +92,26 @@
       </div>
       <ul>
         <li>Authored a five-phase <a href="https://github.com/sajayi1/security-queries/blob/main/KQL/AccountCompromise/PLAYBOOK.md" target="_blank" rel="noopener">email account compromise hunting playbook</a> pairing Defender XDR KQL with Exchange Online PowerShell, with a scenario router mapping each alert type to the phases it needs.</li>
-        <li>Built a standard-library <a href="https://github.com/sajayi1/security-queries/tree/main/Python/PhishingTriage" target="_blank" rel="noopener">Python triage tool</a> that parses .eml, Outlook .msg, and Defender ZIP exports, unwraps Safe Links, extracts IOCs, and generates the Advanced Hunting query to scope the campaign.</li>
+        <li>Built a standard-library <a href="https://github.com/sajayi1/security-queries/tree/main/Python/PhishingTriage" target="_blank" rel="noopener">Python triage tool</a> that parses .eml, Outlook .msg, and Defender ZIP exports, unwraps Safe Links, extracts IOCs, and generates the Advanced Hunting query to scope a campaign.</li>
       </ul>
     </div>
   </section>
 
   <section>
-    <h2>Education &amp; Honors</h2>
+    <h2>Education</h2>
     <div class="entry">
       <div class="entry-row">
-        <span class="entry-title">M.S. Artificial Intelligence for Business, Information Security Concentration, University at Albany, SUNY</span>
+        <span class="entry-title">M.S. Artificial Intelligence for Business, Cybersecurity Concentration, University at Albany, SUNY</span>
         <span class="entry-date">Expected 2027</span>
       </div>
     </div>
     <div class="entry">
       <div class="entry-row">
-        <span class="entry-title">B.S. Emergency Preparedness, Homeland Security &amp; Cybersecurity, Minor in Informatics, University at Albany, SUNY</span>
+        <span class="entry-title">B.S. Emergency Preparedness, Homeland Security &amp; Cybersecurity, University at Albany, SUNY</span>
         <span class="entry-date">Dec 2024</span>
       </div>
     </div>
-    <p class="entry-sub">
-      Dean's List of Distinguished Students (May 2022-2024) &nbsp;|&nbsp;
-      Spellman Award (Aug 2023-May 2024)
-    </p>
-  </section>
-  <section>
-    <h2>Leadership &amp; Volunteer</h2>
-    <div class="entry">
-      <div class="entry-row">
-        <span class="entry-title">Christ Apostolic Church, Student Volunteer</span>
-        <span class="entry-date">Nov 2014-Present</span>
-      </div>
-      <ul>
-        <li>Organize and facilitate the church's annual community Thanksgiving turkey distribution; serve as a drummer for church services.</li>
-      </ul>
-    </div>
+    <p class="entry-sub">Minor in Informatics &nbsp;|&nbsp; Dean's List (2022-2024)</p>
   </section>
 </main>
 
